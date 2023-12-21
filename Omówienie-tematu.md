@@ -60,3 +60,19 @@ Warto zaznaczyć, że gracze korzystający z tego środowiska posiadają dostęp
 W tmrl wstawiamy taką sztuczną inteligencję (model), która nie ma pojęcia o jeździe ani nawet o tym, co to jest droga. Stawiamy ją na początku trasy. Jej zadaniem jest nauczyć się jak najszybciej przejechać trasę, eksplorując swoje możliwości i otoczenie.
 
 Samochód dostarcza obserwacje, jak na przykład obrazy, do sztucznej sieci neuronowej. Sieć ta musi na podstawie tych obserwacji wygenerować najlepsze możliwe sterowanie. To oznacza, że sztuczna inteligencja musi w jakiś sposób zrozumieć, co się dzieje wokół. Aby to osiągnąć, samochód przez kilka godzin (czasami nawet kilka dni) bada świat, stopniowo ucząc się, jak działać efektywnie. Wszystko to opiera się na metodzie głębokiego uczenia ze wzmocnieniem (RL).
+
+## Soft Actor-Critic
+
+Soft Actor-Critic (SAC) to taki algorytm, który uczy się jak kontrolować coś, na przykład samochód, w sposób ciągły i niepewny.
+
+Robi to za pomocą dwóch różnych "mózgów" komputerowych:
+
+Jeden z nich, nazywany "polityką" (lub po prostu "aktorem"), jest jak mózg, który decyduje, co robić, patrząc na to, co dzieje się wokół. To jak kierowca samochodu.
+Drugi to "krytyk", który pomaga polityce nauczyć się jak działać lepiej. To jak nauczyciel, który mówi, czy polityka robi dobre rzeczy czy nie, a polityka się uczy, jak robić lepiej.
+Oba te "mózgi" uczą się razem, pomagając sobie nawzajem. Dzięki temu komputer może uczyć się jeździć, obserwując co się dzieje i próbując robić to coraz lepiej.
+
+SAC ma kilka fajnych rzeczy:
+
+* Może zapamiętywać, co się wydarzyło i użyć tych wspomnień do nauki. Jest to ważne, zwłaszcza gdy nie ma zbyt dużo czasu na uczenie się.
+* Może dawać sterowanie, które nie jest tylko "włącz/wyłącz", ale bardziej "analogowe", jak np. w grze wideo.
+* Stara się robić rzeczy w taki sposób, żeby było możliwie dużo chaosu. To pomaga w badaniu otoczenia i tworzeniu sposobów działania, które są trudniejsze do zepsucia przez niespodziewane rzeczy, takie jak trudne warunki na drodze podczas jazdy samochodem.
