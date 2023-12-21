@@ -279,6 +279,7 @@ treningowego i zwiększa zdolność modelu
 do generalizacji.
 * Early Stopping: To technika polega na
 monitorowaniu wyników na zbiorze walidacyjnym podczas treningu i zatrzymywaniu treningu, gdy wyniki na zbiorze walidacyjnym zaczynają się pogarszać. Pomaga to uniknąć nadmiernej dostosowywania modelu do danych treningowych.
+
 Regularyzacja jest ważnym narzędziem w budowie efektywnych i ogólnie działających modeli
 w uczeniu maszynowym. Dobrze dostosowana
 technika regularyzacji pomaga w kontrolowaniu
@@ -313,10 +314,11 @@ Algorytm Adam to metoda optymalizacji stochastycznej, która może być używana
 procedury spadku gradientu do aktualizacji wag sieci
 neuronowej w sposób iteracyjny na podstawie danych
 treningowych.
+
 Adam został przedstawiony przez Diederika Kingmę
 z OpenAI i Jimmy’ego Ba z Uniwersytetu w Toronto
 w ich artykule z 2015 roku na konferencji ICLR, zatytułowanym „Adam: Metoda optymalizacji stochastycznej“. W niniejszym wpisie będę szeroko korzystał
-z treści ich artykułu, o ile nie zostanie to inaczej zaznaczone.
+z treści ich artykułu, o ile nie zostanie to inaczej zaznaczone.<br />
 Cechy działania algorytmu:
 
 * Jedną z funkcji Adama jest śledzenie średniego
@@ -336,6 +338,7 @@ wymaga ingerencji w postaci wyznaczenia
 odpowiednich hiperparametrów
 Jest on najczęściej stosowanym Optimizerem jeśli
 chodzi o uczenie maszynowe.
+
 ## GELU[6]?
 Funkcja aktywacji o nazwie “GELU”[6] (Gaussian
 Error Linear Unit) stanowi jedną z opcji funkcji
@@ -353,6 +356,7 @@ GELU[6](x) = 0.5x
 π
 (x + 0.044715x3)((
 (12)
+
 GELU[6] to funkcja aktywacji nieliniowa, charakteryzująca się płynnym przejściem między wartościami oraz różniczkowalnością na całym swoim obszarze działania. Funkcja GELU[6] posiada właściwości zbliżone do innych popularnych funkcji aktywacji, takich jak ReLU (Rectified Linear Unit), ale
 jest bardziej wyważona i lepiej radzi sobie z problemem zanikających gradientów (ang. vanishing gradients), który może występować w głębokich sieciach
 neuronowych.
@@ -364,6 +368,7 @@ funkcji aktywacji może znacząco wpłynąć na zdolność modelu do nauki oraz 
 eksperymentowanie z różnymi funkcjami aktywacji
 stanowi często ważny etap procesu projektowania i
 uczenia modeli neuronowych.
+
 ## Wykorzystanie Bellman Backup w Modelu do Trackmanii.
 Bellman backup to kluczowy element w uczeniu
 ze wzmocnieniem, zwłaszcza w kontekście algorytmów dynamicznego programowania, takich jak pro-
@@ -372,25 +377,29 @@ obliczać wartości stanów w procesach decyzyjnych
 Markowa (MDP) i umożliwia agentowi podejmowanie optymalnych decyzji w danym środowisku.
 W grze Trackmania, która jest grą wyścigową, można
 wykorzystać Bellman backup do uczenia modelu, jak
-podejmuje decyzje w grze. Oto, jak to działa w kontekście tej gry:<br />
+podejmuje decyzje w grze. Oto, jak to działa w kontekście tej gry:
+
 (a) Definiowanie MDP: Na początek należy
 zdefiniować model procesu decyzyjnego
 Markowa (MDP) dla gry Trackmania. MDP
 obejmuje stany, akcje, funkcję nagrody i prawdopodobieństwo przejścia między stanami po
-podjęciu określonych akcji.<br />
+podjęciu określonych akcji.
+
 (b) Wartość stanów: Bellman backup pomaga w
 obliczeniach wartości stanów w MDP. Wartość
 stanu to oczekiwana suma nagród, którą można
 osiągnąć, rozpoczynając od tego stanu i działając zgodnie z określoną strategią. Bellman
 backup pozwala na aktualizację tych wartości
 na podstawie informacji o wartościach innych
-stanów.<br />
+stanów.
+
 (c) Iteracyjne uczenie się: W algorytmach
 uczenia ze wzmocnieniem, takich jak Q-learning
 lub algorytm wartości stanowej (Value Iteration), stosuje się iteracyjne procesy aktualizacji wartości stanów za pomocą Bellman backup.
 To umożliwia agentowi uczenie się optymalnej
 strategii, która prowadzi do maksymalizacji na-
-gród w grze.<br />
+gród w grze.
+
 (d) Decyzje agenta: Po obliczeniach wartości
 stanów za pomocą Bellman backup, agent jest
 w stanie podejmować lepsze decyzje w grze. Na
@@ -404,7 +413,7 @@ Noisy jak nazwa wskazuje jest związane z szumem, a
 konkretniej jest to technika wprowadzenia szumu do
 warstw liniowych lub neuronów. Wprowadza stopień
 losowości do modelu. Pomaga to w zmniejszeniu
-bodźców które mogą rozpraszać model przed podejmowaniem dobrej decyzji, oraz zmniejksza prawdopodobieństwo overfittingu.
+bodźców które mogą rozpraszać model przed podejmowaniem dobrej decyzji, oraz zmniejksza prawdopodobieństwo overfittingu.<br />
 Jak można zastosować Noisy Linear przy do modelu?
 * Poziom szumu można dodać do danych które
 są przekazywane do modelu które opisują stan
@@ -490,8 +499,8 @@ osiąga lepsze wyniki i bardziej realistycznie reaguje
 na zmieniające się warunki na torze wyścigowym.
 TQC[8] i SAC[4] to dwie różne kategorie metryk
 i podejść używanych w dziedzinie teorii obliczeń i
-uczenia maszynowego do analizy i oceny algorytmów.
-Oto podstawowe różnice między nimi:
+uczenia maszynowego do analizy i oceny algorytmów.<br />
+Oto podstawowe różnice między nimi:<br />
 Cele:
 
 SAC[4]: Głównym celem SAC[4] jest maksymalizacja kumulacyjnej nagrody w procesie uczenia ze
@@ -499,25 +508,28 @@ wzmocnieniem. TQC[8]: koncentruje się na estymacji rozkładu kwantyli nagród, 
 ryzyko i wartość różnych akcji. Stochastyczność:
 SAC[4]: wprowadza stochastyczność w akcjach, co
 pozwala na generowanie różnych akcji w tym samymstanie. TQC[8]: jest stochastyczny, ale stochastyczność dotyczy estymacji rozkładu kwantyli nagród,
-a nie bezpośrednio akcji. Exploracja:
+a nie bezpośrednio akcji. Exploracja:<br />
 SAC[4]: promuje eksplorację poprzez uwzględnienie
 entropii polityki, co zachęca do różnorodności akcji.
 TQC[4]: skupia się na estymacji rozkładu kwantyli,
 co pomaga w ocenie ryzyka i wartości akcji, ale
 niekoniecznie korzysta z entropii polityki. Uczenie
-offline:
+offline:<br />
 Zarówno SAC[4], jak i TQC, mogą być stosowane
 do uczenia offline, ale implementacja TQC[4] jest
 bardziej zaawansowana. Podsumowując, SAC[4]
 kładzie nacisk na maksymalizację kumulacyjnej nagrody i eksplorację przez stochastyczność akcji, podczas gdy TQC[4] koncentruje się na bardziej zaawansowanej analizie rozkładu kwantyli nagród w celu
 oceny ryzyka i wartości akcji.
+
 ## RTGYM?
 Jest to skórt od “Real-Time Gym”, jest zazywczaj
 używany przy próbie użycia algorytmów dla nauki
 pod nadzorem, na przykład w robotyce czy też grach
 wideo.
+
 Real-Time Gym (rtgym) to prosty i efektywny framework w czasie rzeczywistym, zbudowany na bazie
 Gymnasium. Jest napisany w języku Python.
+
 rtgym umożliwia implementacje procesów decyzyjnych opóźnionych w czasie rzeczywistym w
 aplikacjach realnych. Jego celem jest elastyczne
 ograniczanie momentów wysyłania akcji i pobierania
@@ -530,6 +542,8 @@ wszystkie jej metody abstrakcyjne. Metody nieabstrakcyjne można przesłonić, j
 Następnie skopiuj domyślny słownik konfiguracji rtgym do swojego kodu i zamień wpis “interface” na
 klasę swojego niestandardowego interfejsu. Prawdopodobnie chcesz również zmodyfikować inne wpisy
 w tym słowniku, zależnie od swojej aplikacji.
+
+
 Po zaimplementowaniu niestandardowego interfejsu,
 rtgym używa go do utworzenia w pełni rozwiniętego
 środowiska Gymnasium, które automatycznie radzi
