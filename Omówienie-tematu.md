@@ -9,10 +9,11 @@ Poprzez dokładną analizę różnic między Sophy, AI triumfującą w grze ``Gr
 Kluczowym aspektem tego badania jest analiza algorytmów wykorzystanych do nauki modelu jak i w jaki sposób jeszcze można go ulepszyć, aby osiągać jeszcze lepsze wyniki. Poprzez to dążenie do doskonalenia systemów AI, badanie to może mieć znaczący wpływ na przyszłość technologii gier, a także przyczynić się do ogólnego postępu w dziedzinie sztucznej inteligencji.
 
 Analizując prace, oraz kod przodowników w danym zakresie zauważyliśmy miejsce do usprawnień oraz poprawy modelu, aby uczył się szybciej, dokładniej oraz aby pobił wynik. Nasz model urozmaiciliśmy o TQC, oraz zamieniliśmy algorytmy takie jak GRU wykorzystywane przez Laurenca na LSTM co wytłumaczymy w dalszej części dokumentu.
-![image](https://github.com/Pheoxis/AITrackmania/assets/114611894/dd8351c4-d5be-4bcc-b098-ae0712ab6bfc)
 
 ## Uruchomienie projektu
 Aby uruchomić projekt należy utworzyć 3 konfiguracje projektu w którym to ustawiamy ścieżkę skryptu itp. jak w każdym innym pythonowskim projekcie. Jednak najważniejsza rzecz na którą trzeba zwrócić uwagę to to aby zezwolić na równe odpalanie tych skryptów oraz jako parametr ustawić, --server, --trainer oraz --worker. 
+
+![image](https://github.com/Pheoxis/AITrackmania/assets/114611894/dd8351c4-d5be-4bcc-b098-ae0712ab6bfc)
 
 W takiej też kolejności należy włączyć skrypty. Server nawiązuje połączenie z Trackmanią dzięki pluginom, oraz Trainerem i Workerem. Trainer pobiera dane i uczy się, a Worker na tej podstawie próbuje jechać w zależności jak dobrze wytrenowany jest model, będzie albo poprawie jechać albo uderzać ciągle w ściane i wykonywać różne dziwne ruchy.
 
