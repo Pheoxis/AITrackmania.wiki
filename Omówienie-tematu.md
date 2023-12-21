@@ -18,8 +18,8 @@ Aby uruchomić projekt należy utworzyć 3 konfiguracje projektu w którym to us
 W takiej też kolejności należy włączyć skrypty. Server nawiązuje połączenie z Trackmanią dzięki pluginom, oraz Trainerem i Workerem. Trainer pobiera dane i uczy się, a Worker na tej podstawie próbuje jechać w zależności jak dobrze wytrenowany jest model, będzie albo poprawie jechać albo uderzać ciągle w ściane i wykonywać różne dziwne ruchy.
 
 ## Środowisko
+W tej wersji środowiska dostępne są informacje, dane które dostajemy z API i następnie przetwarzamy dzięki sieciom neuronowym, w tym dane te są wykorzystywane w ``R2D2``, ``SAC`` i innych algorytmach do nauki dzięki którym usprawniana jest nauka modelu. Dodatkowo, wersja ta obejmuje prędkość, bieg oraz obroty na minutę (RPM). To rozwiązanie działa na dowolnej trasie, przy użyciu dowolnej (rozważnej) konfiguracji kamery. Ma też on informacje o nagrodach, checkpointach, okrążeniach i nie tylko.
 ```json5
-W tej wersji środowiska dostępne są informacje, dane które dostajemy z API i następnie przetwarzamy dzięki sieciom neuronowym, w tym dane te są wykorzystywane w R2D2, SAC i innych algorytmach do nauki dzięki którym usprawniana jest nauka modelu. Dodatkowo, wersja ta obejmuje prędkość, bieg oraz obroty na minutę (RPM). To rozwiązanie działa na dowolnej trasie, przy użyciu dowolnej (rozważnej) konfiguracji kamery. Ma też on informacje o nagrodach, checkpointach, okrążeniach i nie tylko.
 "ENV": {
     "RTGYM_INTERFACE": "TM20_BEST_MTQC",
     "SEED": 213769,
