@@ -2,3 +2,5 @@ W czasie rzeczywistym szkolimy algorytmy z wykorzystaniem różnych rodzajów ob
 
 W przeprowadzonym eksperymencie niebieski samochód wykorzystuje pojedynczy pomiar LIDAR, podczas gdy czerwony samochód korzysta z historii 4 pomiarów LIDAR. Pozycje obu pojazdów są rejestrowane w równych odstępach czasu w tej animacji:
 ![turn_tm20](https://github.com/Pheoxis/AITrackmania/assets/114611894/40e487cc-9252-406c-a3d4-6d52740547bf)
+
+Niebieski samochód nauczył się poruszać stałą prędkością, co stanowi najlepsze wykorzystanie możliwości w jego prostym obszarze obserwacji. Z kolei czerwony samochód potrafi wywnioskować wyższe rzędy dynamiki z historii 4 pomiarów LIDAR i skutecznie nauczył się hamować, przejmować wierzchołek zakrętu i ponownie przyspieszać po ostrych zwrotach, co w tej sytuacji okazało się nieco lepsze.
