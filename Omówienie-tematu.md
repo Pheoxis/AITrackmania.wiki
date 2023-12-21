@@ -76,3 +76,9 @@ SAC ma kilka fajnych rzeczy:
 * Może zapamiętywać, co się wydarzyło i użyć tych wspomnień do nauki. Jest to ważne, zwłaszcza gdy nie ma zbyt dużo czasu na uczenie się.
 * Może dawać sterowanie, które nie jest tylko "włącz/wyłącz", ale bardziej "analogowe", jak np. w grze wideo.
 * Stara się robić rzeczy w taki sposób, żeby było możliwie dużo chaosu. To pomaga w badaniu otoczenia i tworzeniu sposobów działania, które są trudniejsze do zepsucia przez niespodziewane rzeczy, takie jak trudne warunki na drodze podczas jazdy samochodem.
+
+## Nagrody
+
+Funkcja nagród przy uczeniu z nadzorem w tym projekcie jest bardzo potrzebna, oraz usprawnia/poprawia naukę modelu. W zależności od działań jakie wykona nasz samochód/model tak zostanie oceniony. Na ocenę, czyli ilość otrzymanej nagrody lub kary wpływa to jakie dzianie wybrał model, im bardziej satysfakcjonujące działanie, np jedzie prosto, rozpędza się, nie uderza w ścianę, tym większa nagroda. Jeśli jednak uderzy w ścianę, źle skręci, czy też pojedzie do tyłu, wtedy otrzymuje kare. Dzięki temu systemowi model chce dostawać jak najwięcej nagród, co doprowadza do poprawy nauki modelu.
+![Reward](https://github.com/Pheoxis/AITrackmania/assets/114611894/1c67d6bc-8c1f-4f50-9a76-57e065b9bfd3)
+
