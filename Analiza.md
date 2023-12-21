@@ -1,5 +1,4 @@
-Do analizy oraz wizualizacji modelu i jego pro-
-cesu uczenia wykorzystaliśmy wandb, jest to skrót
+Do analizy oraz wizualizacji modelu i jego procesu uczenia wykorzystaliśmy wandb, jest to skrót
 od “Weights & Biases”. Wykorzystuje się ją do
 zarządzania eksperymentami, wizualizacją danych
 i monitorowania modeli w uczeniu głębokim i
@@ -13,8 +12,7 @@ Weights & Biases może być wykorzystane w Trackmanii na przykład do:
 oglądać w czasie rzeczywistym wydajność modelu.
 To pozwala na wczesne wykrywanie problemów i dostosowywanie modelu w trakcie pracy.
 * Tworzenie raportów i udostępnianie wyników: Platforma pozwala na tworzenie i udostępnianie raportów
-współpracownikom, co ułatwia komunikację w ze-
-spole.
+współpracownikom, co ułatwia komunikację w zespole.
 * Zarządzanie hiperparametrami: Podczas
 prowadzenia projektu można zarządzać hiper-
 parametrami oraz je śledzić. Przykładowe hiper-
