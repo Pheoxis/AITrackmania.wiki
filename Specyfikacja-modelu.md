@@ -576,8 +576,10 @@ podejmować odpowiednie decyzje na podstawie jego
 bieżącego otoczenia i stanu gry, a także pomaga w
 ocenie jego wydajności.
 
-## PER prioritized experience buffer
+## PER 
+Użycie pamięci replikacji wiąże się z podejmowaniem decyzji na dwóch poziomach: które doświadczenia przechowywać oraz które doświadczenia odtwarzać. Polega ona na priorytetyzowaniu przechowywanych doświadczeń, gdzie niektóre są wybierane częściej niż inne podczas procesu uczenia.
 
+Zasadniczo, PER przypisuje doświadczeniom w pamięci wagę lub priorytet, oparty na błędzie oszacowania wartości przez model. Gdy agent dokonuje predykcji i ocenia wartość akcji, większe błędy w oszacowaniu są interpretowane jako większe znaczenie danego doświadczenia.
 ## N-step learning
 
 ## R2D2 
