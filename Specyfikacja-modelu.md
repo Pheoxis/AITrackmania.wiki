@@ -168,7 +168,7 @@ entropii[5] oznacza, że sekwencja jest bardziej
 przewidywalna, podczas gdy wyższy wskaźnik
 entropii[5] sugeruje większą losowość i nieprzewidywalność.
 
-## Buffer
+## Replay Buffer
 Jest ważny komponent w dziedzinie uczenia ze
 wzmocnieniem, szczególnie w kontekście algorytmów wykorzystujących głębokie sieci neuronowe, takich jak Deep Q-Networks (DQN). Jest to struktura danych lub pamięć, w której gromadzi się
 wcześniejsze doświadczenia agenta zdobyte w trakcie jego interakcji ze środowiskiem.
