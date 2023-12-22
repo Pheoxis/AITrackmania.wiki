@@ -12,6 +12,7 @@ networks. arXiv preprint arXiv:1609.05672, 2016<br />
 [[6]](https://arxiv.org/pdf/2205.15400.pdf) Dan Hendrycks and Kevin Gimpel. Gaussian error linear units (gelus). arXiv preprint arXiv:1606.08415, 2016.]<br />
 
 [[7]](https://arxiv.org/pdf/2303.01500.pdf) Ryuji Imamura, Takuma Seno, Kenta Kawamoto, and Michael Spranger. Expert human-level driving in gran tur- ismo sport using deep reinforcement learning with image-based representation. arXiv preprint arXiv:2111.06449, 2021.<br />
+
 [[8]](https://arxiv.org/pdf/1802.07889.pdf) Arsenii Kuznetsov, Pavel Shvechikov, Alexander Grishin, and Dmitry Vetrov. Controlling overestimation bias with truncated mixture of continuous distributional quantile critics. In International Conference on Machine Learning, pages 5556–5566. PMLR, 2020.<br />
 
 [[9]](https://arxiv.org/pdf/2303.02429.pdf) Zhuang Liu, Zhiqiu Xu, Joseph Jin, Zhiqiang Shen, and Trevor Darrell. Dropout reduces underfitting. arXiv preprint arXiv:2303.01500, 2023.<br />
