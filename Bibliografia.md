@@ -24,3 +24,5 @@ networks. arXiv preprint arXiv:1609.05672, 2016<br />
 [[12]](https://arxiv.org/pdf/2111.00876.pdf) Gabriel C Ullmann, Yann-Gaël Guéhéneuc, Fabio Petrillo, Nicolas Anquetil, and Cristiano Politowski. An exploratory approach for game engine architecture recovery. arXiv preprint arXiv:2303.02429, 2023.<br />
 
 [[13]](https://arxiv.org/pdf/1511.05952.pdf) PER 
+
+[[14]](https://www.researchgate.net/profile/Lucas-Liu-9/publication/334843580_Value_Function_Transfer_for_Deep_Multi-Agent_Reinforcement_Learning_Based_on_N-Step_Returns/links/5d78e09a92851cacdb31754c/Value-Function-Transfer-for-Deep-Multi-Agent-Reinforcement-Learning-Based-on-N-Step-Returns.pdf) N-Step Learning
