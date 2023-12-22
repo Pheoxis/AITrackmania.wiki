@@ -575,3 +575,12 @@ uczeniu maszynowym, które pomaga agentowi w grze
 podejmować odpowiednie decyzje na podstawie jego
 bieżącego otoczenia i stanu gry, a także pomaga w
 ocenie jego wydajności.
+
+## PER prioritized experience buffer
+
+## N-step learning
+
+## R2D2 
+
+## LR scheduler 
+
