@@ -1,3 +1,4 @@
+## Wykorzystywana technologia
 Do analizy oraz wizualizacji modelu i jego procesu uczenia wykorzystaliśmy wandb, jest to skrót
 od “Weights & Biases”. Wykorzystuje się ją do
 zarządzania eksperymentami, wizualizacją danych
@@ -22,3 +23,5 @@ Weights & Biases pozwala na eksperymentowanie z
 różnymi ustawieniami i analizowanie ich wpływu na
 wyniki.
 
+## Opis analizy
+Dwa równoległe projekty jeden to critic a drugi aktor w W&B
