@@ -581,8 +581,23 @@ Użycie pamięci replikacji wiąże się z podejmowaniem decyzji na dwóch pozio
 
 Zasadniczo, PER przypisuje doświadczeniom w pamięci wagę lub priorytet, oparty na błędzie oszacowania wartości przez model. Gdy agent dokonuje predykcji i ocenia wartość akcji, większe błędy w oszacowaniu są interpretowane jako większe znaczenie danego doświadczenia.
 ## N-step learning
+N-Step Learning to technika używana w uczeniu ze wzmocnieniem, szczególnie w algorytmach wykorzystujących metody uczenia wielokrokowego, takie jak Q-learning czy SARSA.
 
+W uczeniu jednokrokowym (single-step learning), agent aktualizuje swoje oszacowania wartości akcji na podstawie jednego kroku czasowego, czyli informacji z jednego punktu czasu (stanu, akcji, nagrody, nowego stanu). Jednak w uczeniu wielokrokowym, takim jak N-Step Learning, aktualizacja wartości akcji następuje na podstawie sekwencji kolejnych kroków czasowych o długości N.
+
+W praktyce, korzystając z N-Step Learning, aktualizacja wartości funkcji wartości (np. Q-function w Q-learningu) jest oparta na sekwencjach N kolejnych kroków czasowych, które agent przebywa w środowisku. Agent oblicza zdyskontowaną sumę nagród za te N kroków, a następnie aktualizuje swoje oszacowania wartości akcji na podstawie tej zdyskontowanej sumy.
+
+Wykorzystanie N-Step Learning może przyspieszyć uczenie agenta, szczególnie w przypadku zadań, w których długoterminowe zależności między akcjami a nagrodami są istotne. Jednakże, wybór optymalnej długości N zależy od konkretnego problemu i może wymagać eksperymentowania z różnymi wartościami, by znaleźć optymalną.
 ## R2D2 
 
 ## LR scheduler 
 
+LR Scheduler, czyli Scheduler szybkości uczenia (Learning Rate Scheduler), to technika wykorzystywana w uczeniu maszynowym, szczególnie w treningu sieci neuronowych. Jest to mechanizm automatycznego regulowania szybkości uczenia w trakcie treningu modelu.
+
+Szybkość uczenia (learning rate) jest jednym z kluczowych hiperparametrów algorytmu uczenia maszynowego, określającym, jak szybko model aktualizuje swoje wagi na podstawie obserwowanych danych. Optymalna wartość szybkości uczenia może mieć duże znaczenie dla efektywności i skuteczności procesu uczenia modelu.
+
+Scheduler szybkości uczenia pozwala na dynamiczne zmienianie wartości szybkości uczenia w trakcie treningu. Może to być zmiana w zależności od numeru epoki, wyników walidacyjnych, spadku funkcji straty czy innych kryteriów.
+
+Te schedulery pozwalają na bardziej elastyczne dostosowywanie procesu uczenia modelu do różnych warunków i charakterystyk danych. Przykładowo, redukcja szybkości uczenia może pomóc uniknąć przetrenowania (overfitting), podczas gdy dynamiczne zwiększenie wartości może pomóc w wyjściu z lokalnych minimów.
+
+Podsumowując, Scheduler szybkości uczenia to mechanizm, który pozwala regulować szybkość uczenia podczas procesu trenowania modelu, co może prowadzić do lepszego uczenia się i ogólnie lepszych rezultatów.
