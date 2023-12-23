@@ -77,3 +77,8 @@ SAC ma kilka fajnych rzeczy:
 * Może dawać sterowanie, które nie jest tylko "włącz/wyłącz", ale bardziej "analogowe", jak np. w grze wideo.
 * Stara się robić rzeczy w taki sposób, żeby było możliwie dużo chaosu. To pomaga w badaniu otoczenia i tworzeniu sposobów działania, które są trudniejsze do zepsucia przez niespodziewane rzeczy, takie jak trudne warunki na drodze podczas jazdy samochodem.
 
+## Autorzy
+
+* ``Kamil Czyżewski``
+
+* ``Kuba Szulc``
