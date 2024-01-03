@@ -1,4 +1,4 @@
-##Co to jest Trackmania?
+## Co to jest Trackmania?
     
 Trackmania to seria komputerowych gier wyścigowych, w których kluczowym aspektem jest rywalizacja na nietypowych torach charakteryzujących się złożonym układem, różnorodnością i często surrealistycznymi elementami. Centralną koncepcją tej serii jest kształtowanie umiejętności kierowcy poprzez koncentrację na precyzji, szybkości i zdolności do przewidywania dynamicznych warunków toru. Gracze mają możliwość tworzenia indywidualnych tras wyścigowych, co wprowadza element kreatywności i interakcji społecznościowej.
 
