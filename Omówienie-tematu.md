@@ -1,7 +1,6 @@
 ## Historia
 W roku 2021, w erze dynamicznego postępu technologicznego, świat gier komputerowych doświadczył niezwykłych przełomów w dziedzinie sztucznej inteligencji (AI). W tym wyjątkowym okresie, pewna fascynująca sztuczna inteligencja o imieniu ``Sophy``  podbiła serca graczy i ekspertów, zdobywając niekwestionowany szczyt osiągnięć. Jej triumf polegał na przewyższeniu umiejętności najlepszych ludzkich graczy w popularnej grze wyścigowej ``Gran Turismo Sport''. Wydarzenie to okazało się nie tylko powiewem zmiany w kontekście gier, ale również zapowiedzią rewolucji w dziedzinie sztucznej inteligencji.
 
-
 Nieco inaczej, ale równie ekscytująco, rozwijała się sytuacja w innym ulubionym tytule miłośników gier wyścigowych – Trackmania. To we francuskich kręgach deweloperskich narodziła się koncepcja tworzenia systemów opartych na sztucznej inteligencji, które miałyby konkurować z graczami. Zespół francuskich programistów podjął się tego wyzwania, wykorzystując różnorodne techniki[3]. Efektem tego było stworzenie kilku zaawansowanych modeli AI dla Trackmanii. Przypieczętowaniem ich osiągnięć było zaprezentowanie modelu o nazwie TMAI w jednym z programów telewizyjnych. TMAI osiągnęło zdumiewający czas przejazdu na testowym torze, plasując się jednak nieco poniżej rekordu ludzkiego gracza. To świadczy o zdolnościach technologicznych AI, ale też o pewnych granicach, które nadal stawiają przed nią ludzcy rywale.
 
 Poprzez dokładną analizę różnic między Sophy, AI triumfującą w grze ``Gran Turismo Sport``, a TMAI, triumfującą w Trackmanii, badacze dążą do zgłębienia tajemnic, które skrywają mechanizmy decydujące o sukcesie tych dwóch systemów. Analiza ta, wykraczając poza granice pojedynczych gier, może rzucić światło na ogólną skuteczność różnych technik uczenia maszynowego i algorytmów uczenia ze wzmocnieniem.
@@ -10,12 +9,6 @@ Kluczowym aspektem tego badania jest analiza algorytmów wykorzystanych do nauki
 
 Analizując prace, oraz kod przodowników w danym zakresie zauważyliśmy miejsce do usprawnień oraz poprawy modelu, aby uczył się szybciej, dokładniej oraz aby pobił wynik. Nasz model urozmaiciliśmy o TQC, oraz zamieniliśmy algorytmy takie jak GRU wykorzystywane przez Laurenca na LSTM co wytłumaczymy w dalszej części dokumentu.
 
-## Uruchomienie projektu
-Aby uruchomić projekt należy utworzyć 3 konfiguracje projektu w którym to ustawiamy ścieżkę skryptu itp. jak w każdym innym pythonowskim projekcie. Jednak najważniejsza rzecz na którą trzeba zwrócić uwagę to to aby zezwolić na równe odpalanie tych skryptów oraz jako parametr ustawić, --server, --trainer oraz --worker. 
-
-![image](https://github.com/Pheoxis/AITrackmania/assets/114611894/dd8351c4-d5be-4bcc-b098-ae0712ab6bfc)
-
-W takiej też kolejności należy włączyć skrypty. Server nawiązuje połączenie z Trackmanią dzięki pluginom, oraz Trainerem i Workerem. Trainer pobiera dane i uczy się, a Worker na tej podstawie próbuje jechać w zależności jak dobrze wytrenowany jest model, będzie albo poprawie jechać albo uderzać ciągle w ściane i wykonywać różne dziwne ruchy.
 
 ## Środowisko
 W tej wersji środowiska dostępne są informacje, dane które dostajemy z API i następnie przetwarzamy dzięki sieciom neuronowym, w tym dane te są wykorzystywane w ``R2D2``, ``SAC`` i innych algorytmach do nauki dzięki którym usprawniana jest nauka modelu. Dodatkowo, wersja ta obejmuje prędkość, bieg oraz obroty na minutę (RPM). To rozwiązanie działa na dowolnej trasie, przy użyciu dowolnej (rozważnej) konfiguracji kamery. Ma też on informacje o nagrodach, checkpointach, okrążeniach i nie tylko. W tym dane wejściowe brane są z [pluginu](https://openplanet.dev/plugin/sac_getdata?fbclid=IwAR1Y-MtafPdQ1bQY5XGIC1yhZCbDjTILbHkE-PYaJsY4MxPf8ndfK2ok2Is)
