@@ -5,13 +5,7 @@ Trackmania to seria komputerowych gier wyścigowych, w których kluczowym aspekt
 Znaczącym aspektem Trackmanii jest konkurujący charakter rozgrywki, zarówno w trybie dla pojedynczego gracza, jak i w trybach wieloosobowych. Gracze rywalizują o uzyskanie jak najlepszych czasów przejazdu na wybranych torach, a ich osiągnięcia są udokumentowane na tzw. ``liderboardsach``. Ta koncentracja na umiejętnościach kierowcy, szybkości reakcji i zdolności do efektywnego wykorzystania toru stanowi fundamentalną dynamikę rozgrywki w świecie Trackmanii.
 
 Zespół deweloperów skonstruował strukturę o nazwie tmrl (Trackmania Reinforcement Learning), która umożliwia szkolenie sztucznych inteligencji do autonomicznej jazdy w grze Trackmania. W ramach tej rozprawy, wykorzystujemy model sztucznej inteligencji oparty na technologii lidar, stanowiący nasz punkt odniesienia. W naszy modelu nie wykorzystujemy lidar, co jest spowodowane tym ,że trasy na których uczymy na trasach o różnych wzniesieniach co automatycznie wyklucza dany system .W celu uproszczenia, w dalszej części pracy będziemy używać określenia ``TMAI`` (Trackmania AI) w odniesieniu do tego modelu.
-## Tor dla AI
-![track-map](https://github.com/Pheoxis/AITrackmania/assets/114611894/56a7bf6d-04b2-4708-8e48-a7c2800a552a)
 
-Francuscy programiści stworzyli specjalnie zaprojektowany tor o nazwie ``tmrl-test``, na którym przeprowadzili serię 10 prób z wykorzystaniem swojego modelu sztucznej inteligencji. Uzyskany średni czas wyniósł 47,176 sekundy. W celu zdobycia bardziej osobistej perspektywy, samodzielnie podjął próbę pokonania tego toru i uzyskał średni czas 38 sekund. Tym samym jawi się przestrzeń dla potencjalnych udoskonaleń.
-
-
-Niezmiernie interesującym przykładem sztucznej inteligencji zdolnej do samodzielnej jazdy w grze wyścigowej jest również AI o nazwie ``Sophy``, rozwijana przez zespół Sony AI. Przy czym warto zauważyć, że to rozwiązanie zostało zoptymalizowane z myślą o innym tytule wyścigowym, mianowicie ``Gran Turismo Sport`` (GTS).
 
 ## Co to jest Tmrl
 
@@ -43,3 +37,8 @@ nurtu badawczego, mającego na celu przekroczenie granic osiągalności sztuczne
 środowiskach gier wyścigowych, co może wpłynąć na
 przyszły rozwój zarówno technologii, jak i samych
 produkcji gier komputerowych
+
+## Tor dla AI
+![track-map](https://github.com/Pheoxis/AITrackmania/assets/114611894/56a7bf6d-04b2-4708-8e48-a7c2800a552a)
+
+Francuscy programiści stworzyli specjalnie zaprojektowany tor o nazwie ``tmrl-test``, na którym przeprowadzili serię 10 prób z wykorzystaniem swojego modelu sztucznej inteligencji. Uzyskany średni czas wyniósł 47,176 sekundy. W celu zdobycia bardziej osobistej perspektywy, samodzielnie podjął próbę pokonania tego toru i uzyskał średni czas 38 sekund. Tym samym jawi się przestrzeń dla potencjalnych udoskonaleń.
