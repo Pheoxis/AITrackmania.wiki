@@ -6,6 +6,200 @@ Mrówką w naszym przypadku jest samochód a krętą ścieżką tor wyścigowy, 
 
 Do wykonania tego zadania wykorzystaliśmy wiele bibliotek, modeli, interfejsów, algorytmów itp. a to wszystko mamy opisane w dalszej części ``Wiki``
 
+## Uruchomienie gry z pluginem
+Aby pluginy działały należy zainstalować OpenPlanet, a następnie wgrać 2 pluginy.Podajemy link poniżej:
+[link do naszego pluginu: ](https://openplanet.dev/plugin/sac_getdata?fbclid=IwAR3_SYN044uBNKPbwSgpbxckrzmKgfiUHSX7b65nLGIM-ydu_QnB5IFcD6Q)
+[link do pluginu PlayerState: ](https://openplanet.dev/plugin/playerstate?fbclid=IwAR0vZW1-BZLGCR6Dm_rZ-5GtUjttsR6rDPyssjm-ofrDWr54rHuKNT4AYEE)
+
+nasz plugin wygląda tak
+```json5
+bool send_memory_buffer(Net::Socket@ sock, MemoryBuffer@ buf)
+{
+	if (!sock.Write(buf))
+	{
+		// If this fails, the socket might not be open. Something is wrong!
+		print("INFO: Disconnected, could not send data.");
+		return false;
+	}
+	return true;
+}
+
+void append_float(MemoryBuffer@ buf, float val)
+{
+	buf.Write(val);
+}
+
+void append_bool(MemoryBuffer@ buf, bool val)
+{
+	if (val)
+	{
+		buf.Write(1.0f);
+	}
+	else
+	{
+		buf.Write(0.0f);
+
+	}
+}
+
+void append_int(MemoryBuffer@ buf, int32 val)
+{
+	buf.Write(float(val));
+}
+
+void Main()
+{
+
+	float prev_speed = 0;
+    float speed = 0;
+	float prev_acceleration = 0;
+    float acceleration = 0;
+	float jerk = 0;
+	bool isBraking = false;
+	bool isFinished = false;
+    int _curCP = 0;
+    int _curLap = 0;
+	while(true)
+	{
+		CSceneVehicleVisState@ vehicle = VehicleState::ViewingPlayerState();
+
+		CHmsCamera@ cam = Camera::GetCurrent();
+
+		auto sock_serv = Net::Socket();
+		if (!sock_serv.Listen("[127.0.0.1](http://127.0.0.1/?fbclid=IwAR3gQySX6GTcUzAyQDsHNWlle_CvYmR6hTZjmiSQPEvPBGoiye-T0IqM5Fc)", 9000)) {
+			print("Could not initiate server socket.");
+			return;
+		}
+		print(Time::Now + ": Waiting for incoming connection...");
+
+		while(!sock_serv.CanRead()){
+			yield();
+		}
+		print("Socket can read");
+		auto sock = sock_serv.Accept();
+
+		print(Time::Now + ": Accepted incomming connection.");
+
+		while (!sock.CanWrite()) {
+			yield();
+		}
+		print("Socket can write");
+		print(Time::Now + ": Connected!");
+
+		// OpenPlanet can store bytes in a MemoryBuffer:
+		MemoryBuffer@ buf = MemoryBuffer(0);
+
+		bool cc = true;
+		while(cc)
+		{
+			CTrackMania@ app = cast<CTrackMania>(GetApp());
+			if(app is null)
+			{
+				yield();
+				continue;
+			}
+			CSmArenaClient@ playground = cast<CSmArenaClient>(app.CurrentPlayground);
+			if(playground is null)
+			{
+				yield();
+				continue;
+			}
+			CSmArena@ arena = cast<CSmArena>(playground.Arena);
+			if(arena is null)
+			{
+				yield();
+				continue;
+			}
+			if(arena.Players.Length <= 0)
+			{
+				yield();
+				continue;
+			}
+
+			auto player = arena.Players[0];
+			if(player is null)
+			{
+				yield();
+				continue;
+			}
+
+			CSmScriptPlayer@ api = cast<CSmScriptPlayer>(player.ScriptAPI);
+			if(api is null)
+			{
+				yield();
+				continue;
+			}
+			if(vehicle is null)
+			{
+				yield();
+				continue;
+			}
+			auto race_state = playground.GameTerminals[0].UISequence_Current;
+
+			speed = api.Speed;
+      		acceleration = speed - prev_speed;
+			jerk = acceleration - prev_acceleration;
+      		prev_speed = speed;
+			prev_acceleration = acceleration;
+			isBraking = api.InputIsBraking;
+
+            if(race_state == SGamePlaygroundUIConfig::EUISequence::Finish || race_state == SGamePlaygroundUIConfig::EUISequence::EndRound)
+			{
+				isFinished = true;
+			}
+			else
+			{
+				isFinished = false;
+			}
+
+			if(PlayerState::GetRaceData().PlayerState == PlayerState::EPlayerState::EPlayerState_Driving) 
+			{
+				auto info = PlayerState::GetRaceData().dPlayerInfo;
+				_curCP = info.NumberOfCheckpointsPassed;
+				_curLap = info.CurrentLapNumber;
+			} 
+			else 
+			{
+				_curCP = 0;
+				_curLap = 0;
+			}
+
+			buf.Seek(0, 0);
+            		append_float(buf, _curCP);
+            		append_float(buf, _curLap);	
+			append_float(buf, vehicle.FrontSpeed);
+			append_float(buf, api.Position.x); 
+			append_float(buf, api.Position.y);
+			append_float(buf, api.Position.z);
+			append_float(buf, api.InputSteer);
+			append_float(buf, api.InputGasPedal);
+			append_bool(buf, isBraking);
+			append_bool(buf, isFinished);
+			append_float(buf, acceleration);
+			append_float(buf, jerk);
+      			append_float(buf, api.AimYaw);
+			append_float(buf, api.AimPitch);
+			append_float(buf, vehicle.FLSteerAngle);
+			append_float(buf, vehicle.FRSteerAngle);
+            		append_float(buf, vehicle.FLSlipCoef); 
+			append_float(buf, vehicle.FRSlipCoef);			
+			append_float(buf, api.EngineCurGear);
+
+			buf.Seek(0, 0);
+			
+	    		cc = send_memory_buffer(sock, buf);
+
+			yield();  // this statement stops the script until the next frame
+		}
+		sock.Close();
+		sock_serv.Close();
+	}
+}
+```
+
+Następnie należy wejść w ``CREATE -> EDIT MAP -> LOCAL MAP -> TMRL_TEST -> GREEN FLAG``.
+A po tym wciskamy F3 wybieramy plugins i reload naszego pluginu i uruchamiamy projekt z pythona opisany niżej
+
 ## Uruchomienie projektu
 Aby uruchomić projekt należy utworzyć 3 konfiguracje projektu w którym to ustawiamy ścieżkę skryptu itp. jak w każdym innym pythonowskim projekcie. Jednak najważniejsza rzecz na którą trzeba zwrócić uwagę to to aby zezwolić na równe odpalanie tych skryptów oraz jako parametr ustawić, --server, --trainer oraz --worker. 
 
@@ -157,6 +351,7 @@ W tej wersji środowiska dostępne są informacje, dane które dostajemy z API i
   }
 }
 ```
+
 Warto zaznaczyć, że gracze korzystający z tego środowiska posiadają dostęp do informacji wzrokowych lub dźwiękowych: nie wprowadzamy żadnych "oszustw", które uniemożliwiłyby przeniesienie tej metodyki do prawdziwego świata. Niemniej jednak, jeśli zechcesz "oszukiwać", możesz łatwo zainspirować się naszymi interfejsami rtgym, aby stworzyć własne niestandardowe środowisko do gry w TrackMania.
  
 ## Szczegóły uczenia
