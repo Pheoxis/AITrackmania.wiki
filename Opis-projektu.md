@@ -9,6 +9,20 @@ Wykorzystaliśmy Trackmania Reinforcement Learning (TMRL) - wrapper Gymnasium od
 - kącie nachylenia przednich kół
 ![Yaw_Axis_Corrected](https://github.com/Pheoxis/AITrackmania/assets/30904370/45f8262e-9596-446c-92e4-130da9c8f242)
 
+Na początku korzystaliśmy z algorytmu SAC, czyli Soft Actor-Critic, to zaawansowany algorytm uczenia ze wzmocnieniem, który stosuje podejście oparte na funkcjach aktora i krytyka. Jest on szczególnie znany ze swojej skuteczności w rozwiązywaniu złożonych problemów sterowania i decyzji w środowiskach ciągłych. Oto główne cechy i działanie algorytmu SAC:
+
+1. Dwa Rodzaje Sieci: SAC wykorzystuje dwie główne sieci neuronowe:
+- Actor Network: Sieć aktora generuje akcję na podstawie obserwowanego stanu. W SAC, akcje są wybierane na podstawie probabilistycznej polityki, co oznacza, że dla danego stanu sieć proponuje rozkład prawdopodobieństwa różnych akcji.
+- Critic Network: Sieć krytyka ocenia jakość akcji podjętych przez aktora, wykorzystując funkcję wartości. W SAC, funkcja wartości jest wykorzystywana do oceny oczekiwanych nagród przy danym stanie i akcji.
+
+2. Maximizing Entropy: Unikalnym aspektem SAC jest jego nacisk na maksymalizację entropii, czyli różnorodności akcji. To oznacza, że algorytm nie tylko dąży do maksymalizacji nagrody, ale również do utrzymywania wysokiej entropii polityki. Dzięki temu algorytm jest bardziej odporny na nadmierne dopasowanie (overfitting) i lepiej radzi sobie z eksploracją środowiska.
+
+3. Uczenie Off-Policy: SAC jest algorytmem off-policy, co oznacza, że może uczyć się z doświadczeń zgromadzonych w przeszłości, niezależnie od obecnie stosowanej polityki. Wykorzystuje to w mechanizmie podobnym do "experience replay", gdzie doświadczenia są przechowywane w pamięci i ponownie wykorzystywane do uczenia.
+
+4. Ciągłe Środowiska Akcji: SAC jest szczególnie dobrze przystosowany do środowisk z ciągłym przestrzeniami akcji, co sprawia, że jest idealny do zastosowań takich jak robotyka czy kontrola autonomicznych pojazdów.
+
+5. Stabilność i Efektywność: Dzięki kombinacji maksymalizacji entropii i efektywnego wykorzystania doświadczeń, SAC jest uważany za jeden z bardziej stabilnych i efektywnych algorytmów uczenia ze wzmocnieniem, szczególnie w złożonych środowiskach.
+
 Aby zwiększyć wydajność naszego modelu, wprowadziliśmy następujące udoskonalenia:
 
 1. PER (Prioritized Experience Replay): Ta technika stosuje losowanie ważone oparte na znormalizowanych sumach nagród z poszczególnych epizodów. Pozwala to modelowi koncentrować się na najbardziej wartościowych doświadczeniach, przyspieszając i efektywizując proces uczenia.
