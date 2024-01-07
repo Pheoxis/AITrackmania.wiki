@@ -137,9 +137,9 @@ void Main()
 			auto race_state = playground.GameTerminals[0].UISequence_Current;
 
 			speed = api.Speed;
-      		acceleration = speed - prev_speed;
+      		        acceleration = speed - prev_speed;
 			jerk = acceleration - prev_acceleration;
-      		prev_speed = speed;
+      		        prev_speed = speed;
 			prev_acceleration = acceleration;
 			isBraking = api.InputIsBraking;
 
