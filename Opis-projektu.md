@@ -9,7 +9,12 @@ Wykorzystaliśmy TrackMania Reinforcement Learning (TMRL) - wrapper Gymnasium od
 - kącie nachylenia przednich kół
 ![Yaw_Axis_Corrected](https://github.com/Pheoxis/AITrackmania/assets/30904370/45f8262e-9596-446c-92e4-130da9c8f242)
 
-By poprawić wydajność modelu dodaliśmy:
-- PER (Prioritized Experience Replay), gdzie wagami losowań są znormalizowane sumy nagród z epizodów   
-- TQC (Truncated Quantile Critics), gdzie krytycy zwracają rozkład normalny możliwych akcji dla danych obserwacji oraz ~8% (liczba obcinanych próbek jak i liczba próbek są hiperparametrami) najwyższych wykonywanych akcji jest obcinane dla stabilniejszego uczenia
-- R2D2 (Recurrent Experience Replay in Distributed Reinforcement Learning), który łączy rekurencyjne przetwarzanie danych, rozproszone uczenie, technikę powtarzania doświadczeń oraz różne strategie stabilizacji i optymalizacji, aby efektywnie radzić sobie z trudnymi problemami wymagającymi zarówno krótko-, jak i długoterminowej analizy danych.
+Aby zwiększyć wydajność naszego modelu, wprowadziliśmy następujące udoskonalenia:
+
+1. PER (Prioritized Experience Replay): W tej technice zastosowaliśmy losowanie ważone oparte na znormalizowanych sumach nagród z poszczególnych epizodów. Taki system pozwala modelowi skoncentrować się na tych doświadczeniach, które oferują najwięcej wartości edukacyjnej, przyczyniając się do efektywniejszego i szybszego uczenia się.
+
+2. TQC (Truncated Quantile Critics): W tej metodzie, krytycy generują rozkład normalny potencjalnych akcji dla danych obserwacji. Dodatkowo, około 8% (liczba ta, podobnie jak liczba próbek, jest hiperparametrem) akcji z najwyższymi wartościami jest odcinanych. Taki sposób postępowania ma na celu zapewnienie stabilniejszego uczenia, redukując wpływ wartości odstających, czyli ekstremalnych przypadków.
+
+3. R2D2 (Recurrent Experience Replay in Distributed Reinforcement Learning): To zaawansowane podejście łączy rekurencyjne przetwarzanie danych z rozproszonym uczeniem, wykorzystując technikę powtarzania doświadczeń. Wprowadza również różne strategie stabilizacji i optymalizacji. Celem R2D2 jest efektywne radzenie sobie z złożonymi problemami, które wymagają analizy danych zarówno w krótkim, jak i długim horyzoncie czasowym.
+
+Te trzy techniki znacznie przyczyniły się do poprawy wydajności naszego modelu w środowisku TrackMania, umożliwiając mu skuteczniejsze i bardziej stabilne uczenie się z doświadczeń w różnych scenariuszach gry.
