@@ -51,14 +51,14 @@ void Main()
 {
 
 	float prev_speed = 0;
-    float speed = 0;
+        float speed = 0;
 	float prev_acceleration = 0;
-    float acceleration = 0;
+        float acceleration = 0;
 	float jerk = 0;
 	bool isBraking = false;
 	bool isFinished = false;
-    int _curCP = 0;
-    int _curLap = 0;
+        int _curCP = 0;
+        int _curLap = 0;
 	while(true)
 	{
 		CSceneVehicleVisState@ vehicle = VehicleState::ViewingPlayerState();
