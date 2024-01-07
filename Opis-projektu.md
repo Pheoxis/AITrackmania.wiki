@@ -6,5 +6,5 @@ Skorzystaliśmy z TMRL, ponieważ jest wrapperem Gymnasium od OpenAI do uczenia 
 - kąt pitch i yaw
 ![Yaw_Axis_Corrected](https://github.com/Pheoxis/AITrackmania/assets/30904370/45f8262e-9596-446c-92e4-130da9c8f242)
 - współczynnik tarcia przednich opon
-- obecna przekładnia silnika
+- obecny bieg samochodu
 - kąt nachylenia przednich kół
