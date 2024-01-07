@@ -8,8 +8,8 @@ Do wykonania tego zadania wykorzystaliśmy wiele bibliotek, modeli, interfejsów
 
 ## Uruchomienie gry z pluginem
 Aby pluginy działały należy zainstalować OpenPlanet, a następnie wgrać 2 pluginy.Podajemy link poniżej:
-[link do naszego pluginu: ](https://openplanet.dev/plugin/sac_getdata?fbclid=IwAR3_SYN044uBNKPbwSgpbxckrzmKgfiUHSX7b65nLGIM-ydu_QnB5IFcD6Q)
-[link do pluginu PlayerState: ](https://openplanet.dev/plugin/playerstate?fbclid=IwAR0vZW1-BZLGCR6Dm_rZ-5GtUjttsR6rDPyssjm-ofrDWr54rHuKNT4AYEE)
+- [link](https://openplanet.dev/plugin/sac_getdata?fbclid=IwAR3_SYN044uBNKPbwSgpbxckrzmKgfiUHSX7b65nLGIM-ydu_QnB5IFcD6Q) do naszego pluginu
+- [link](https://openplanet.dev/plugin/playerstate?fbclid=IwAR0vZW1-BZLGCR6Dm_rZ-5GtUjttsR6rDPyssjm-ofrDWr54rHuKNT4AYEE) do pluginu PlayerState
 
 nasz plugin wygląda tak
 ```json5
