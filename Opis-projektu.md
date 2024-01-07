@@ -12,8 +12,10 @@ Wykorzystaliśmy Trackmania Reinforcement Learning (TMRL) - wrapper Gymnasium od
 Na początku korzystaliśmy z algorytmu SAC, czyli Soft Actor-Critic, to zaawansowany algorytm uczenia ze wzmocnieniem, który stosuje podejście oparte na funkcjach aktora i krytyka. Jest on szczególnie znany ze swojej skuteczności w rozwiązywaniu złożonych problemów sterowania i decyzji w środowiskach ciągłych. Oto główne cechy i działanie algorytmu SAC:
 
 1. Dwa Rodzaje Sieci: SAC wykorzystuje dwie główne sieci neuronowe:
-- Actor Network: Sieć aktora generuje akcję na podstawie obserwowanego stanu. W SAC, akcje są wybierane na podstawie probabilistycznej polityki, co oznacza, że dla danego stanu sieć proponuje rozkład prawdopodobieństwa różnych akcji.
-- Critic Network: Sieć krytyka ocenia jakość akcji podjętych przez aktora, wykorzystując funkcję wartości. W SAC, funkcja wartości jest wykorzystywana do oceny oczekiwanych nagród przy danym stanie i akcji.
+   * Actor Network: Sieć aktora generuje akcję na podstawie obserwowanego stanu. W SAC, akcje są wybierane na podstawie probabilistycznej polityki, co 
+   oznacza, że dla danego stanu sieć proponuje rozkład prawdopodobieństwa różnych akcji.
+   * Critic Network: Sieć krytyka ocenia jakość akcji podjętych przez aktora, wykorzystując funkcję wartości. W SAC, funkcja wartości jest wykorzystywana 
+   do oceny oczekiwanych nagród przy danym stanie i akcji.
 
 2. Maximizing Entropy: Unikalnym aspektem SAC jest jego nacisk na maksymalizację entropii, czyli różnorodności akcji. To oznacza, że algorytm nie tylko dąży do maksymalizacji nagrody, ale również do utrzymywania wysokiej entropii polityki. Dzięki temu algorytm jest bardziej odporny na nadmierne dopasowanie (overfitting) i lepiej radzi sobie z eksploracją środowiska.
 
