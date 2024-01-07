@@ -8,3 +8,8 @@ Wykorzystaliśmy TrackMania Reinforcement Learning (TMRL) - wrapper Gymnasium od
 - biegu samochodu 
 - kącie nachylenia przednich kół
 ![Yaw_Axis_Corrected](https://github.com/Pheoxis/AITrackmania/assets/30904370/45f8262e-9596-446c-92e4-130da9c8f242)
+
+By poprawić wydajność modelu dodaliśmy:
+- PER (Prioritized Experience Replay), gdzie wagami losowań są znormalizowane sumy nagród z epizodów   
+- TQC (Truncated Quantile Critics), gdzie krytycy zwracają rozkład normalny możliwych akcji dla danych obserwacji oraz ~8% (liczba obcinanych próbek jak i liczba próbek są hiperparametrami) najwyższych wykonywanych akcji jest obcinane dla stabilniejszego uczenia
+- R2D2 (Recurrent Experience Replay in Distributed Reinforcement Learning), który łączy rekurencyjne przetwarzanie danych, rozproszone uczenie, technikę powtarzania doświadczeń oraz różne strategie stabilizacji i optymalizacji, aby efektywnie radzić sobie z trudnymi problemami wymagającymi zarówno krótko-, jak i długoterminowej analizy danych.
