@@ -3,7 +3,7 @@ Wykorzystaliśmy Trackmania Reinforcement Learning (TMRL) - wrapper Gymnasium od
 - przyspieszeniu
 - zrywie (pochodnej przyspieszenia)
 - własnych danych wejściowych
-- kąty pochylenia i odchylenia pojazdu
+- kąty pochylenia i odchylenia pojazdu (pitch and yaw)
 - współczynniku tarcia przednich opon
 - biegu samochodu 
 - kącie nachylenia przednich kół
