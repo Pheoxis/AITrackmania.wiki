@@ -77,6 +77,8 @@ System nagród w Trackmania 2020 jest złożony i wielowymiarowy, motywując age
 
 2. **Nagrody za Całą Trasę**: Dodatkowe nagrody są przyznawane za ukończenie całego okrążenia, co motywuje agenta do dążenia do końca wyścigu.
 
+![image](https://github.com/Pheoxis/AITrackmania/assets/30904370/e9d8c055-2f2a-49a5-b08d-4d39902f10ff)
+
 ### System Kar
 
 System kar jest równie ważny, co system nagród, ponieważ pomaga w korygowaniu niepożądanych zachowań agenta.
