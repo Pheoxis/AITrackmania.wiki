@@ -76,6 +76,8 @@ Chociaż nasz projekt osiągnął znaczące wyniki, istnieje wiele obszarów, w 
 8. **Rozwój Interaktywnych Narzędzi Wizualizacyjnych:**
    - Tworzenie interaktywnych narzędzi wizualizacyjnych, które pozwalają na obserwację i analizę zachowania modelu w czasie rzeczywistym, może pomóc w lepszym zrozumieniu procesu uczenia i identyfikacji obszarów do dalszych ulepszeń.
 
+9. **Implementacja DreameraV3:**
+
 Te potencjalne ulepszenia mogą znacznie zwiększyć skuteczność i wszechstronność naszego projektu uczenia ze wzmocnieniem w Trackmania, otwierając nowe możliwości dla przyszłych badań i zastosowań.
 
 ---
