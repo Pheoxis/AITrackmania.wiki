@@ -49,6 +49,46 @@ Te trzy techniki znacząco przyczyniły się do poprawy wydajności naszego mode
 ---
 
 # Funkcja nagród
+## Zaawansowane Techniki Nagrywania Punktów Kontrolnych i System Nagród w Trackmania 2020
+
+W projekcie uczenia ze wzmocnieniem w grze Trackmania 2020, kluczowym elementem jest precyzyjne nagrywanie i przetwarzanie punktów kontrolnych na torze wyścigowym. Te punkty kontrolne nie tylko kierują agentem, ale także stanowią podstawę dla systemu nagród i kar. W tym artykule przyjrzymy się bliżej zaawansowanym technikom nagrywania punktów kontrolnych oraz systemowi nagród i kar.
+
+### Interpolacja Sześcienna dla Punktów Kontrolnych
+
+Interpolacja sześcienna jest wykorzystywana do generowania dodatkowych punktów kontrolnych w miejscach, gdzie jest to najbardziej potrzebne - na zakrętach. Dzięki temu agent otrzymuje więcej informacji o torze w tych kluczowych miejscach, co jest szczególnie ważne, ponieważ na zakrętach pojazd porusza się wolniej i wymaga precyzyjniejszego sterowania. 
+
+1. **Więcej Punktów na Zakrętach**: Na prostych odcinkach toru punkty kontrolne są rozmieszczone rzadziej, natomiast na zakrętach ich gęstość jest zwiększana. Dzięki temu agent lepiej "rozumie" tor i może efektywniej się po nim poruszać.
+
+2. **Gładka Trajektoria**: Interpolacja sześcienna zapewnia płynność trajektorii, co jest kluczowe dla efektywnego i realistycznego modelowania ruchu pojazdu.
+
+### Wygładzanie Gaussowskie
+
+Wygładzanie Gaussowskie jest stosowane do usunięcia błędów ludzkich i innych anomalii z danych trajektorii. Pozwala to na stworzenie bardziej spójnej i realistycznej ścieżki, którą agent może śledzić.
+
+1. **Redukcja Szumów**: Przez zastosowanie filtru Gaussa, nieregularności i niewielkie błędy w danych są wygładzane, co prowadzi do bardziej płynnej i przewidywalnej trajektorii.
+
+2. **Lepsza Generalizacja**: Dzięki wygładzeniu, agent jest w stanie lepiej generalizować i adaptować się do różnych warunków na torze.
+
+### System Nagród
+
+System nagród w Trackmania 2020 jest złożony i wielowymiarowy, motywując agenta do osiągania coraz lepszych wyników.
+
+1. **Nagrody za Punkt Kontrolny**: Agent otrzymuje nagrodę za każdy przejechany punkt kontrolny. To zachęca do szybkiego i skutecznego poruszania się po torze.
+
+2. **Nagrody za Całą Trasę**: Dodatkowe nagrody są przyznawane za ukończenie całego okrążenia, co motywuje agenta do dążenia do końca wyścigu.
+
+### System Kar
+
+System kar jest równie ważny, co system nagród, ponieważ pomaga w korygowaniu niepożądanych zachowań agenta.
+
+1. **Kara Ciągła**: Możliwa jest implementacja ciągłej kary, na przykład za utrzymanie niskiej prędkości lub nieefektywne manewry.
+
+2. **Kara za Oddalenie od Trajektorii**: Agent jest karany, gdy oddala się zbytnio od najbliższego nagranego punktu trajektorii. To zmusza go do trzymania się wyznaczonej ścieżki i unikania wypadków.
+
+### Podsumowanie
+
+Zaawansowane techniki nagrywania punktów kontrolnych, takie jak interpolacja sześcienna i wygładzanie gaussowskie, odgrywają kluczową rolę w tworzeniu efektywnego środowiska uczenia dla agenta w Trackmania 2020. Połączone z dobrze zaprojektowanym systemem nagród i kar, te techniki pozwalają na stworzenie zaawansowanego modelu uczenia ze wzmocnieniem, który efektywnie symuluje realistyczne wyścigi samochodowe.
+
 Funkcja nagród w przedstawionym kodzie dla modelu w Trackmania 2020 jest złożona i opiera się na kilku kluczowych elementach:
 
 1. **Obliczanie Nagrody na Podstawie Postępu na Torze:**
