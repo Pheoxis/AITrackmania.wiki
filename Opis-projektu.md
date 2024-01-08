@@ -7,7 +7,8 @@ Wykorzystaliśmy Trackmania Reinforcement Learning (TMRL) - wrapper Gymnasium od
 - współczynniku tarcia przednich opon
 - biegu samochodu 
 - kącie nachylenia przednich kół
-![Yaw_Axis_Corrected](https://github.com/Pheoxis/AITrackmania/assets/30904370/45f8262e-9596-446c-92e4-130da9c8f242)
+
+![motion_yaw_pitch_roll](https://github.com/Pheoxis/AITrackmania/assets/30904370/53148c71-030e-4f65-9a07-cf07d822ca14)
 
 ---
 
