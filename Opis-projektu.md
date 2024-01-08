@@ -9,6 +9,8 @@ Wykorzystaliśmy Trackmania Reinforcement Learning (TMRL) - wrapper Gymnasium od
 - kącie nachylenia przednich kół
 ![Yaw_Axis_Corrected](https://github.com/Pheoxis/AITrackmania/assets/30904370/45f8262e-9596-446c-92e4-130da9c8f242)
 
+---
+
 Na początku korzystaliśmy z algorytmu SAC, czyli Soft Actor-Critic ([Oryginalny artykuł na temat SAC](https://arxiv.org/abs/1801.01290)), to zaawansowany algorytm uczenia ze wzmocnieniem, który stosuje podejście oparte na funkcjach aktora i krytyka. Jest on szczególnie znany ze swojej skuteczności w rozwiązywaniu złożonych problemów sterowania i decyzji w środowiskach ciągłych. Oto główne cechy i działanie algorytmu SAC:
 
 1. **SAC wykorzystuje dwie główne sieci neuronowe:**
@@ -29,6 +31,8 @@ SAC jest szczególnie dobrze przystosowany do środowisk z ciągłym przestrzeni
 5. **Stabilność i Efektywność:**
 Dzięki kombinacji maksymalizacji entropii i efektywnego wykorzystania doświadczeń, SAC jest uważany za jeden z bardziej stabilnych i efektywnych algorytmów uczenia ze wzmocnieniem, szczególnie w złożonych środowiskach.
 
+---
+
 Aby zwiększyć wydajność naszego modelu, wprowadziliśmy następujące udoskonalenia:
 
 1. **PER (Prioritized Experience Replay):**
@@ -41,3 +45,37 @@ W TQC krytycy generują rozkład normalny możliwych akcji dla danych obserwacji
 R2D2 łączy rekurencyjne przetwarzanie danych z rozproszonym uczeniem i techniką powtarzania doświadczeń. Dodatkowo algorytm wprowadza różne strategie stabilizacji i optymalizacji. R2D2 efektywnie radzi sobie z trudnymi problemami wymagającymi zarówno krótko-, jak i długoterminowej analizy danych, wykorzystując m.in. LSTM i jego pochodne. Algorytm polega na batchowaniu wybranego epizodu (selekcjonowanego przez PER) i sekwencyjnym przetwarzaniu go przez model. Aby zwiększyć stabilność uczenia, batche częściowo się pokrywają (stopień pokrycia jest hiperparametrem). [Oryginalny artykuł na temat R2D2](https://dx.doi.org/10.1109/tasc.2022.3158634).
 
 Te trzy techniki znacząco przyczyniły się do poprawy wydajności naszego modelu w środowisku Trackmania, umożliwiając skuteczniejsze i bardziej stabilne uczenie się na podstawie doświadczeń w różnorodnych scenariuszach gry.
+
+---
+
+**Potencjalne Ulepszenia Projektu Uczenia ze Wzmocnieniem w Trackmania**
+
+Chociaż nasz projekt osiągnął znaczące wyniki, istnieje wiele obszarów, w których można go dalej rozwijać i ulepszać. Oto kilka potencjalnych kierunków na przyszłe ulepszenia:
+
+1. **Zastosowanie Technik Transferu Uczenia:**
+   - Rozważenie wykorzystania technik transferu uczenia może znacznie przyspieszyć proces uczenia się nowych torów lub zadań w Trackmania. Przenoszenie wiedzy z jednego toru na inny lub z jednego modelu pojazdu na inny może zwiększyć efektywność uczenia i zmniejszyć potrzebną ilość danych do treningu.
+
+2. **Ulepszenie Eksploracji za Pomocą Sztucznej Ciekawości:**
+   - Implementacja mechanizmów sztucznej ciekawości, takich jak intrinsic motivation, może poprawić eksplorację modelu, szczególnie w środowiskach, gdzie nagrody są rzadkie lub trudne do osiągnięcia. To może pomóc modelowi lepiej radzić sobie w bardziej złożonych scenariuszach Trackmania.
+
+3. **Wykorzystanie Technik Uczenia Współbieżnego:**
+   - Zastosowanie technik uczenia współbieżnego, takich jak rozproszone uczenie ze wzmocnieniem, może znacznie przyspieszyć proces uczenia poprzez równoczesne przetwarzanie i analizę danych z wielu instancji środowiska.
+
+4. **Optymalizacja Architektury Sieci Neuronowych:**
+   - Eksperymentowanie z różnymi architekturami sieci neuronowych, w tym głębszymi sieciami konwolucyjnymi dla przetwarzania obrazów i bardziej złożonymi sieciami rekurencyjnymi dla przetwarzania sekwencji czasowych, może przynieść lepsze wyniki w modelowaniu złożonych dynamik Trackmania.
+
+5. **Zastosowanie Uczenia Wzmocnionego Multi-Agentowego:**
+   - Rozważenie multi-agentowego podejścia do uczenia ze wzmocnieniem, gdzie różne modele uczą się współzawodniczyć lub współpracować na torze, może prowadzić do bardziej zaawansowanych strategii i lepszego zrozumienia interakcji między pojazdami.
+
+6. **Integracja z Zaawansowanymi Technikami Symulacji:**
+   - Integracja modelu z bardziej zaawansowanymi technikami symulacji, które mogą lepiej odwzorowywać rzeczywiste warunki jazdy i fizykę pojazdów, może pomóc w lepszym generalizowaniu nauczonych umiejętności do rzeczywistych zastosowań.
+
+7. **Automatyzacja Procesu Dostosowywania Hiperparametrów:**
+   - Zastosowanie technik automatyzacji, takich jak optymalizacja bayesowska, do dostosowywania hiperparametrów modelu może prowadzić do lepszej wydajności i stabilności uczenia bez konieczności ręcznego dostrajania.
+
+8. **Rozwój Interaktywnych Narzędzi Wizualizacyjnych:**
+   - Tworzenie interaktywnych narzędzi wizualizacyjnych, które pozwalają na obserwację i analizę zachowania modelu w czasie rzeczywistym, może pomóc w lepszym zrozumieniu procesu uczenia i identyfikacji obszarów do dalszych ulepszeń.
+
+Te potencjalne ulepszenia mogą znacznie zwiększyć skuteczność i wszechstronność naszego projektu uczenia ze wzmocnieniem w Trackmania, otwierając nowe możliwości dla przyszłych badań i zastosowań.
+
+---
