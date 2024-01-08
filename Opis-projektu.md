@@ -48,6 +48,35 @@ Te trzy techniki znacząco przyczyniły się do poprawy wydajności naszego mode
 
 ---
 
+# Funkcja nagród
+Funkcja nagród w przedstawionym kodzie dla modelu w Trackmania 2020 jest złożona i opiera się na kilku kluczowych elementach:
+
+1. **Obliczanie Nagrody na Podstawie Postępu na Torze:**
+   - Nagroda jest obliczana na podstawie różnicy indeksów między aktualną a poprzednią pozycją na torze, przeliczanych na procentowy postęp. Jest to podstawowy sposób na ocenę, jak dobrze pojazd radzi sobie na torze.
+
+2. **Kary za Wypadki i Stałe Penalizacje:**
+   - Jeśli pojazd ulegnie wypadkowi (crashed), od nagrody odejmowana jest kara (`crash_penalty`). Istnieje również stała kara (`constant_penalty`), która jest odejmowana od nagrody w każdym kroku.
+
+3. **Bonusy za Szybkość:**
+   - Model zawiera mechanizm nagradzania za utrzymanie wysokiej prędkości. Jeśli prędkość przekracza określone progi, do nagrody dodawany jest bonus prędkości (`speed_bonus`).
+
+4. **Kary za Odległość od Trajektorii:**
+   - Jeśli pojazd znajduje się zbyt daleko od trajektorii, nagroda jest redukowana do zera. Jest to mechanizm zapobiegający odchodzeniu pojazdu od zaplanowanej ścieżki.
+
+5. **Bonusy za Osiągnięcia:**
+   - Dodatkowe nagrody są przyznawane za osiągnięcie nowego okrążenia (`next_lap`), przejechanie przez punkt kontrolny (`next_cp`) oraz zbliżenie się do końca toru (`near_finish`).
+
+6. **Warunki Zakończenia Epizodu:**
+   - Epizod jest zakończony, jeśli przez określoną liczbę kroków (`nb_zero_rew_before_failure`) nie zostanie przyznana żadna nagroda, lub jeśli minimalna liczba kroków przed niepowodzeniem (`min_nb_steps_before_failure`) nie zostanie osiągnięta.
+
+7. **Adaptacyjne Dostosowywanie Parametrów:**
+   - Funkcja nagród zawiera mechanizmy adaptacyjne, takie jak zmiana minimalnej liczby kroków przed niepowodzeniem na podstawie średniej ruchomej nagród z poprzednich epizodów.
+
+8. **Rejestrowanie i Analiza Wyników:**
+   - Używając narzędzia `wandb`, funkcja nagród rejestruje i analizuje wyniki, co pozwala na dogłębne zrozumienie i optymalizację procesu uczenia.
+
+---
+
 **Potencjalne Ulepszenia Projektu Uczenia ze Wzmocnieniem w Trackmania**
 
 Chociaż nasz projekt osiągnął znaczące wyniki, istnieje wiele obszarów, w których można go dalej rozwijać i ulepszać. Oto kilka potencjalnych kierunków na przyszłe ulepszenia:
