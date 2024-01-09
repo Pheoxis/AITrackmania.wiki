@@ -11,7 +11,39 @@ Wykorzystaliśmy Trackmania Reinforcement Learning (TMRL) - wrapper Gymnasium od
 ![motion_yaw_pitch_roll](https://github.com/Pheoxis/AITrackmania/assets/30904370/53148c71-030e-4f65-9a07-cf07d822ca14)
 
 ---
+Jak wcześniej wspomnieliśmy pracę rozpoczęliśmy od uczenia modelu na bazie zdjęć, ponieważ myśleliśmy jak jest to powszechnie wiadome, że przetrzymują więcej informacji. Co za tym idzie więcej danych do uczenia modelu. Jednakże okazało się to być błędna koncepcja przy naszej pracy.
+Lecz tworząc nasze modele na podstawie zdjęć korzystaliśmy z takich technik jak:<br />
+* IMPALA 
+* EfficientNet
 
+Algorytm IMPALA (Importance Weighted Actor-Learner Architectures) to innowacyjny model uczenia ze wzmocnieniem, który wykorzystuje architekturę z wieloma aktorami i uczniami. Główne cechy i działanie algorytmu IMPALA to:
+
+1. **Skalowalność:**
+   IMPALA wykorzystuje równoległe środowiska do uczenia wielu aktorów i uczniów. Każdy aktor zbiera dane z różnych części środowiska, a następnie uczniowie korzystają z tych danych do aktualizacji modelu. Dzięki temu osiąga się skalowalność, umożliwiając skuteczne uczenie na dużych zbiorach danych.
+
+2. **Uczenie Asynchroniczne:**
+   Algorytm IMPALA wykorzystuje asynchroniczne uczenie, co oznacza, że procesy zbierania danych i aktualizacji modelu nie są zsynchronizowane. Pozwala to na ciągłe zbieranie danych z różnych części środowiska, jednocześnie aktualizując modele uczniów.
+
+3. **Uczenie Wagi Istotności:**
+   IMPALA stosuje wagę istotności, czyli ważone próbkowanie doświadczeń, co oznacza, że niektóre doświadczenia są bardziej istotne niż inne podczas procesu uczenia. Pozwala to na bardziej efektywne wykorzystanie zbieranych danych.
+
+4. **Efektywne Uczenie w Środowiskach Rozproszonych:**
+   Dzięki architekturze równoległej i asynchronicznej, IMPALA świetnie sprawdza się w środowiskach rozproszonych, umożliwiając wydajne uczenie na wielu procesorach lub maszynach.
+
+Natomiast EfficientNet to rodzina modeli sieci neuronowych opracowanych przez Google, która wykorzystuje efektywne metody skalowania sieci neuronowych. Główne cechy i działanie EfficientNet to:
+
+1. **Metoda Skalowania:**
+   EfficientNet wykorzystuje metody skalowania, w których uwzględnia się rozmiar sieci w każdej warstwie (szerokość, wysokość, głębokość) i odpowiednio je skaluje. To podejście pozwala na zbudowanie bardziej wydajnych i dokładnych modeli, minimalizując jednocześnie liczbę parametrów.
+
+2. **Compound Scaling:**
+   Model EfficientNet wykorzystuje tzw. "compound scaling", czyli jednoczesne skalowanie głębokości, szerokości i rozdzielczości. Dzięki temu model jest bardziej elastyczny i efektywniejszy w porównaniu do tradycyjnych metod skalowania sieci.
+
+3. **Dokładność przy Oszczędności Parametrów:**
+   Efektywne skalowanie pozwala na uzyskanie modeli o wysokiej dokładności, nawet przy ograniczonej liczbie parametrów. To sprawia, że EfficientNet jest atrakcyjny w zastosowaniach, gdzie ograniczone są zasoby obliczeniowe.
+
+4. **Stosowanie w Transfer Learningu:**
+   Model EfficientNet jest często stosowany w transfer learningu, czyli wykorzystywany do uczenia na nowych zbiorach danych poprzez wstępne uczenie na dużych zbiorach danych (np. ImageNet). Dzięki swojej elastyczności i wydajności, model ten jest użyteczny w wielu dziedzinach przetwarzania obrazów.
+---
 Na początku korzystaliśmy z algorytmu SAC, czyli Soft Actor-Critic ([Oryginalny artykuł na temat SAC](https://arxiv.org/abs/1801.01290)), to zaawansowany algorytm uczenia ze wzmocnieniem, który stosuje podejście oparte na funkcjach aktora i krytyka. Jest on szczególnie znany ze swojej skuteczności w rozwiązywaniu złożonych problemów sterowania i decyzji w środowiskach ciągłych. Oto główne cechy i działanie algorytmu SAC:
 
 1. **SAC wykorzystuje dwie główne sieci neuronowe:**
@@ -152,10 +184,8 @@ Chociaż nasz projekt osiągnął znaczące wyniki, istnieje wiele obszarów, w 
 
 Te potencjalne ulepszenia mogą znacznie zwiększyć skuteczność i wszechstronność naszego projektu uczenia ze wzmocnieniem w Trackmania, otwierając nowe możliwości dla przyszłych badań i zastosowań.
 
-
 ---
 
 # TO DO: 
 - [ ] Poprawić sekcję "Potencjalne Ulepszenia Projektu Uczenia ze Wzmocnieniem w Trackmania".
 - [ ] Wytrenować dobry model i go nagrać
-- [ ] Napisać o IMPALI i EfficientNet
