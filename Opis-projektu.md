@@ -156,7 +156,7 @@ Te potencjalne ulepszenia mogą znacznie zwiększyć skuteczność i wszechstron
 ---
 
 # TO DO: 
-[] Poprawić sekcję "Potencjalne Ulepszenia Projektu Uczenia ze Wzmocnieniem w Trackmania".
-[] Wytrenować dobry model i go nagrać
-[] Napisać o IMPALI i EfficientNet
-[] Napisać o wykresach z wandb w sposób konkretny.
+- [] Poprawić sekcję "Potencjalne Ulepszenia Projektu Uczenia ze Wzmocnieniem w Trackmania".
+- [] Wytrenować dobry model i go nagrać
+- [] Napisać o IMPALI i EfficientNet
+- [] Napisać o wykresach z wandb w sposób konkretny.
