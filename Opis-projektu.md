@@ -176,3 +176,12 @@ warstw sieci neuronowej, rodzaj funkcji aktywacji.
 Weights & Biases pozwala na eksperymentowanie z
 różnymi ustawieniami i analizowanie ich wpływu na
 wyniki.
+
+---
+
+# TO DO: 
+[] Poprawić sekcję "Potencjalne Ulepszenia Projektu Uczenia ze Wzmocnieniem w Trackmania".
+[] Wytrenować dobry model i go nagrać
+[] Przenieść speed bonus do if reward != 0.0 i dać constant penalty na 0.
+[] Napisać o IMPALI i EfficientNet
+[] Napisać o wykresach z wandb w sposób konkretny.
