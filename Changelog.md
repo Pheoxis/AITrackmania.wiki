@@ -8,3 +8,4 @@
 8. Added wandb gradient logging
 9. Added seed to make experiments more reproducible
 10. Improved reward recording (gaussian smoothing, cubic spline interpolation and spacing)
+11. Added gamepad controls mapping
