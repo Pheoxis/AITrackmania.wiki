@@ -15,6 +15,7 @@
 14. Added reward trajectory and track info plotting
 15. Added rewards for checkpoints and laps
 16. Reward scaling (for stability of learning)
+17. Added steps without reward oscillator
 
 # To do/ ideas for future improvement:
 1. Test TQC
