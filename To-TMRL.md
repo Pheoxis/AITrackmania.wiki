@@ -13,6 +13,8 @@
 12. Added weight decay
 13. Added crash penalty from vgamepad's motors
 14. Added reward trajectory and track info plotting
+15. Added rewards for checkpoints and laps
+16. Reward scaling (for stability of learning)
 
 # To do/ ideas for future improvement:
 1. Test TQC
