@@ -17,10 +17,9 @@
 # To do/ ideas for future improvement:
 1. Test TQC
 2. Test N-step learning
-3. Tinker with model input (for example add angle between car and track trajectory)
+3. Test and tinker with model input (for example add angle between car and track trajectory)
 4. Add VAE or sth like DreamerV3 even
-5. Test model input
-6. Add conv1d for track info
-7. Improve GPU usage (during training on my RTX 4090 i have only 20% usage)
-8. Liquid Networks?
-9. Add player replays to replay buffer
+5. Add conv1d for track info
+6. Improve GPU usage (during training on my RTX 4090 i have only 20% usage)
+7. Liquid Networks?
+8. Add player's replays to replay buffer
