@@ -19,4 +19,4 @@
 4. Add VAE or sth like DreamerV3 even
 5. Test model input
 6. Add conv1d for track info
-7. 
+7. Improve GPU usage (during training on my RTX 4090 i have only 20% usage)
