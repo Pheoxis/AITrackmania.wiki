@@ -17,4 +17,6 @@
 2. Test N-step learning
 3. Tinker with model input (for example add angle between car and track trajectory)
 4. Add VAE or sth like DreamerV3 even
-5.  
+5. Test model input
+6. Add conv1d for track info
+7. 
