@@ -12,6 +12,7 @@
 11. Added gamepad controls mapping
 12. Added weight decay
 13. Added crash penalty from vgamepad's motors
+14. Added reward trajectory and track info plotting
 
 # To do/ ideas for future improvement:
 1. Test TQC
