@@ -1,3 +1,4 @@
+# Changelog
 1. Added TQC
 2. Added n-step learning
 3. Changed plugin, added track info
@@ -10,3 +11,10 @@
 10. Improved reward recording (gaussian smoothing, cubic spline interpolation and spacing)
 11. Added gamepad controls mapping
 12. Added weight decay
+
+# To do/ ideas for future improvement:
+1. Test TQC
+2. Test N-step learning
+3. Tinker with model input (for example add angle between car and track trajectory)
+4. Add VAE or sth like DreamerV3 even
+5.  
