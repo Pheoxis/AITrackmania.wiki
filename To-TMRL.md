@@ -23,3 +23,4 @@
 6. Add conv1d for track info
 7. Improve GPU usage (during training on my RTX 4090 i have only 20% usage)
 8. Liquid Networks?
+9. Add player replays to replay buffer
