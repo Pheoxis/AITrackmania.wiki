@@ -11,6 +11,7 @@
 10. Improved reward recording (gaussian smoothing, cubic spline interpolation and spacing)
 11. Added gamepad controls mapping
 12. Added weight decay
+13. Added crash penalty from vgamepad's motors
 
 # To do/ ideas for future improvement:
 1. Test TQC
