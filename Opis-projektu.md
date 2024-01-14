@@ -183,9 +183,3 @@ Chociaż nasz projekt osiągnął znaczące wyniki, istnieje wiele obszarów, w 
 9. **Implementacja DreameraV3:**
 
 Te potencjalne ulepszenia mogą znacznie zwiększyć skuteczność i wszechstronność naszego projektu uczenia ze wzmocnieniem w Trackmania, otwierając nowe możliwości dla przyszłych badań i zastosowań.
-
----
-
-# TO DO: 
-- [ ] Poprawić sekcję "Potencjalne Ulepszenia Projektu Uczenia ze Wzmocnieniem w Trackmania".
-- [ ] Wytrenować dobry model i go nagrać
